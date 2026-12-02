@@ -1,3 +1,5 @@
+// Boss: "The Hollow Choir" - Many voices as one signifies overwhelming scale;
+// "Hollow" implies an emptied void of menace without unnecessary exposition.
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 
